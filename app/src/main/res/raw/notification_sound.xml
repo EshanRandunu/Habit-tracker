@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder for notification sound -->
+<!-- Replace this file with an actual audio file (e.g., notification_sound.mp3) -->
+<sound xmlns:android="http://schemas.android.com/apk/res/android" />

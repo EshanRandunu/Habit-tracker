@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Your Mood"
+        android:textColor="@color/text_primary"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Mood RadioGroup -->
+    <RadioGroup
+        android:id="@+id/moodRadioGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="20dp">
+
+        <!-- Happy -->
+        <RadioButton
+            android:id="@+id/radioHappy"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😊 Happy"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:buttonTint="@color/mood_happy"
+            android:background="@color/background"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Neutral -->
+        <RadioButton
+            android:id="@+id/radioNeutral"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😐 Neutral"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:buttonTint="@color/mood_neutral"
+            android:background="@color/background"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Sad -->
+        <RadioButton
+            android:id="@+id/radioSad"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😔 Sad"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:buttonTint="@color/mood_sad"
+            android:background="@color/background"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Angry -->
+        <RadioButton
+            android:id="@+id/radioAngry"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😠 Angry"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:buttonTint="@color/mood_angry"
+            android:background="@color/background"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Tired -->
+        <RadioButton
+            android:id="@+id/radioTired"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="😴 Tired"
+            android:textSize="16sp"
+            android:padding="16dp"
+            android:buttonTint="@color/mood_tired"
+            android:background="@color/background" />
+
+    </RadioGroup>
+
+    <!-- Note Input -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Add a note (Optional)"
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/moodNoteEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textCapSentences|textMultiLine"
+            android:minLines="2"
+            android:maxLines="3" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>
